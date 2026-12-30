@@ -1,6 +1,6 @@
 [package]
 name = "atlas-031-s-mu2000"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Yamaha MU2000 hardware emulator running real firmware"
